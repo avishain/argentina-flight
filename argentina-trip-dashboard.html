@@ -1,0 +1,2273 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ארגנטינה 2026 | מרכז השליטה לנסיעה</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --bg-subtle: #e2e8f0;
+      --surface: #ffffff;
+      --surface-hover: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --primary-soft: #e0f2fe;
+      --sky: #38bdf8;
+      --sun: #f59e0b;
+      --sun-soft: #fef3c7;
+      --emerald: #059669;
+      --emerald-soft: #d1fae5;
+      --rose: #e11d48;
+      --rose-soft: #ffe4e6;
+      --violet: #7c3aed;
+      --violet-soft: #ede9fe;
+      --header-bg: linear-gradient(135deg, #0b192c 0%, #0f2c59 55%, #0369a1 100%);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-subtle: #1e293b;
+      --surface: #111827;
+      --surface-hover: #1e293b;
+      --border: #1f2937;
+      --border-strong: #334155;
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-dark: #0ea5e9;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --sun: #fbbf24;
+      --sun-soft: rgba(251, 191, 36, 0.14);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.14);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.15);
+      --violet: #a78bfa;
+      --violet-soft: rgba(167, 139, 250, 0.15);
+      --header-bg: linear-gradient(135deg, #060d19 0%, #0f172a 55%, #0c4a6e 100%);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 20px 40px -12px rgba(0, 0, 0, 0.6);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Heebo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    /* ===== TOP HERO HEADER ===== */
+    .hero {
+      background: var(--header-bg);
+      color: #ffffff;
+      padding: 20px 20px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(56, 189, 248, 0.22), transparent 40%),
+        radial-gradient(circle at 88% 10%, rgba(251, 191, 36, 0.16), transparent 36%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 18px;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .flag-emblem {
+      width: 50px;
+      height: 50px;
+      border-radius: 15px;
+      background: linear-gradient(180deg, #74acdf 0%, #74acdf 33%, #ffffff 33%, #ffffff 67%, #74acdf 67%, #74acdf 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), inset 0 0 0 1px rgba(255,255,255,0.45);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .flag-sun {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35);
+    }
+
+    .hero-title {
+      font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .hero-subtitle {
+      font-size: 0.92rem;
+      color: rgba(226, 232, 240, 0.88);
+      margin-top: 3px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #f8fafc;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .countdown-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: #fef3c7;
+      padding: 7px 13px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.11);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 12px;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .icon-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-1px);
+    }
+
+    /* ===== STICKY TAB NAVIGATION ===== */
+    .tabs-shell {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tabs-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tabs-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 11px 16px;
+      border-radius: 13px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .tab-btn:hover {
+      background: var(--surface-hover);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border-color: rgba(2, 132, 199, 0.25);
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.1);
+    }
+
+    [data-theme="dark"] .tab-btn.active {
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    .tab-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--text-secondary);
+      transition: all var(--transition);
+    }
+
+    .tab-btn.active .tab-badge {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .tab-badge.done {
+      background: var(--emerald-soft) !important;
+      color: var(--emerald) !important;
+    }
+
+    /* ===== MAIN CONTENT CONTAINER ===== */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 22px 16px 56px;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeSlide 0.25s ease-out;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== CARDS & GRID ===== */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 860px) {
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .card-clickable {
+      cursor: pointer;
+    }
+
+    .card-clickable:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .section-heading h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--text);
+    }
+
+    .section-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ===== READINESS RINGS ===== */
+    .kpi-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .kpi-label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.1;
+    }
+
+    .kpi-meta {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ring-wrap {
+      width: 66px;
+      height: 66px;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .ring-wrap svg {
+      width: 66px;
+      height: 66px;
+      transform: rotate(-90deg);
+    }
+
+    .ring-bg {
+      fill: none;
+      stroke: var(--bg-subtle);
+      stroke-width: 6;
+    }
+
+    .ring-fill {
+      fill: none;
+      stroke-width: 6;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.55s ease;
+    }
+
+    .ring-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    /* ===== BOARDING PASS / FLIGHT CARDS ===== */
+    .flight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .flight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 18px;
+      background: var(--surface-hover);
+      border-bottom: 1px dashed var(--border-strong);
+      flex-wrap: wrap;
+    }
+
+    .flight-dir {
+      font-weight: 800;
+      font-size: 0.96rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tag-blue { background: var(--primary-soft); color: var(--primary-dark); }
+    [data-theme="dark"] .tag-blue { color: #7dd3fc; }
+    .tag-amber { background: var(--sun-soft); color: #b45309; }
+    [data-theme="dark"] .tag-amber { color: #fcd34d; }
+    .tag-green { background: var(--emerald-soft); color: #047857; }
+    [data-theme="dark"] .tag-green { color: #6ee7b7; }
+    .tag-rose { background: var(--rose-soft); color: #be123c; }
+    [data-theme="dark"] .tag-rose { color: #fda4af; }
+    .tag-violet { background: var(--violet-soft); color: #6d28d9; }
+    [data-theme="dark"] .tag-violet { color: #c4b5fd; }
+
+    .flight-body {
+      padding: 18px;
+    }
+
+    .leg-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+    }
+
+    .airport-code {
+      font-size: 1.5rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+
+    .airport-time {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 2px;
+    }
+
+    .airport-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .leg-center {
+      text-align: center;
+      min-width: 110px;
+    }
+
+    .leg-line {
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary-soft), var(--primary), var(--primary-soft));
+      position: relative;
+      margin: 6px 0;
+    }
+
+    .leg-flight-no {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .leg-dur {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .layover-banner {
+      margin: 10px 0;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--sun-soft);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: #92400e;
+      font-size: 0.84rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    [data-theme="dark"] .layover-banner {
+      color: #fde68a;
+    }
+
+    .codes-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .copy-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .copy-chip:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .copy-chip code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    [data-theme="dark"] .copy-chip code {
+      color: #7dd3fc;
+    }
+
+    /* ===== JET LAG INTERACTIVE STEPPER ===== */
+    .jetlag-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 780px) {
+      .jetlag-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .jl-step-btn {
+      text-align: right;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 13px;
+      cursor: pointer;
+      font-family: inherit;
+      color: var(--text);
+      transition: all var(--transition);
+    }
+
+    .jl-step-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .jl-step-btn.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+    }
+
+    .jl-step-num {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .jl-step-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .jl-step-time {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .jl-detail-box {
+      background: var(--surface-hover);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .jl-detail-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .jl-detail-list {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .jl-detail-list li::before {
+      content: "•";
+      color: var(--primary);
+      font-weight: 900;
+      margin-left: 8px;
+    }
+
+    /* ===== FILTER PILLS & TOOLBAR ===== */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .pill-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .pill-btn:hover {
+      border-color: var(--primary);
+      color: var(--text);
+    }
+
+    .pill-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .progress-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 190px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--emerald));
+      transition: width 0.35s ease;
+    }
+
+    .progress-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    /* ===== CHECKLIST ITEMS ===== */
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .items-grid { grid-template-columns: 1fr; }
+    }
+
+    .check-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      transition: all var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .check-card.checked {
+      opacity: 0.68;
+      background: var(--surface-hover);
+    }
+
+    .check-card.checked .item-title {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .check-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .custom-cb {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid var(--border-strong);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all var(--transition);
+      color: #ffffff;
+    }
+
+    .custom-cb.checked {
+      background: var(--emerald);
+      border-color: var(--emerald);
+    }
+
+    .item-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .item-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .item-desc {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .item-details {
+      margin-top: 8px;
+      padding-top: 9px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      display: none;
+    }
+
+    .item-details.open {
+      display: block;
+    }
+
+    .item-details ul {
+      padding-right: 18px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .item-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .mini-link-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 0;
+    }
+
+    .mini-link-btn:hover {
+      text-decoration: underline;
+    }
+
+    .delete-btn {
+      background: none;
+      border: none;
+      color: var(--rose);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: auto;
+      opacity: 0.75;
+    }
+
+    .delete-btn:hover {
+      opacity: 1;
+    }
+
+    /* ===== ADD ITEM BAR ===== */
+    .add-bar {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+
+    .add-input, .add-select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      outline: none;
+      transition: border-color var(--transition);
+    }
+
+    .add-input {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .add-input:focus, .add-select:focus {
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    /* ===== CALLOUTS ===== */
+    .callout {
+      border-radius: 14px;
+      padding: 15px 17px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .callout-amber {
+      background: var(--sun-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #78350f;
+    }
+
+    [data-theme="dark"] .callout-amber {
+      color: #fde68a;
+    }
+
+    .callout-blue {
+      background: var(--primary-soft);
+      border: 1px solid rgba(2, 132, 199, 0.28);
+      color: #0c4a6e;
+    }
+
+    [data-theme="dark"] .callout-blue {
+      color: #bae6fd;
+    }
+
+    .callout-green {
+      background: var(--emerald-soft);
+      border: 1px solid rgba(5, 150, 105, 0.3);
+      color: #065f46;
+    }
+
+    [data-theme="dark"] .callout-green {
+      color: #a7f3d0;
+    }
+
+    .callout-icon {
+      font-size: 1.35rem;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .callout strong {
+      font-weight: 800;
+    }
+
+    /* ===== ACCOMMODATION & QUICK INFO ===== */
+    .info-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .info-row strong {
+      color: var(--text);
+    }
+
+    /* ===== TOAST ===== */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      z-index: 999;
+      opacity: 0;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ===== SEARCH INPUT IN PACKING ===== */
+    .search-box {
+      position: relative;
+      min-width: 210px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 8px 34px 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--primary);
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      pointer-events: none;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ===== PRINT STYLES ===== */
+    @media print {
+      .tabs-shell, .hero-actions, .add-bar, .filter-pills, .search-box, .mini-link-btn, .delete-btn, .toast {
+        display: none !important;
+      }
+      .tab-panel {
+        display: block !important;
+        page-break-after: always;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .card, .flight-card, .check-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+      }
+      .item-details {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="brand-block">
+          <div class="flag-emblem" aria-hidden="true">
+            <div class="flag-sun"></div>
+          </div>
+          <div>
+            <h1 class="hero-title">ארגנטינה 2026 — מרכז השליטה לנסיעה</h1>
+            <div class="hero-subtitle">
+              <span>בואנוס איירס • 27.11.2026 – 08.12.2026</span>
+              <span class="hero-pill">☀️ 25°–30° ביום | 17°–21° בערב</span>
+              <span class="hero-pill">🕒 5- שעות מישראל</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <div class="countdown-chip" id="countdownChip">⏳ מחשב זמן להמראה...</div>
+          <button class="icon-btn" id="themeToggleBtn" title="החלף מצב כהה/בהיר">🌙 מצב כהה</button>
+          <button class="icon-btn" onclick="window.print()" title="הדפס או שמור כ-PDF">🖨️ הדפסה</button>
+          <button class="icon-btn" id="resetBtn" title="אפס סימונים">↺ איפוס</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY TAB NAVIGATION -->
+  <nav class="tabs-shell" aria-label="ניווט ראשי">
+    <div class="tabs-bar" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="overview">
+        <span>✈️</span>
+        <span>סקירה, טיסות וג'ט לג</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="todos">
+        <span>📋</span>
+        <span>משימות (To-Do)</span>
+        <span class="tab-badge" id="badgeTodos">0/0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="meds">
+        <span>💊</span>
+        <span>תרופות ותוספים</span>
+        <span class="tab-badge" id="badgeMeds">0/0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="packing">
+        <span>🧳</span>
+        <span>רשימת אריזה</span>
+        <span class="tab-badge" id="badgePacking">0/0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- ================= TAB 1: OVERVIEW, FLIGHTS & JET LAG ================= -->
+    <section id="tab-overview" class="tab-panel active" role="tabpanel">
+      <!-- Readiness KPI Cards (clickable to jump to tabs) -->
+      <div class="grid-3">
+        <div class="card card-clickable kpi-card" onclick="switchTab('todos')">
+          <div>
+            <div class="kpi-label">📋 רשימת משימות (To-Do)</div>
+            <div class="kpi-value" id="kpiTodosVal">0 / 8</div>
+            <div class="kpi-meta" id="kpiTodosMeta">לחץ למעבר למשימות ←</div>
+          </div>
+          <div class="ring-wrap">
+            <svg viewBox="0 0 66 66">
+              <circle class="ring-bg" cx="33" cy="33" r="27"></circle>
+              <circle class="ring-fill" id="ringTodos" cx="33" cy="33" r="27" stroke="#0284c7" stroke-dasharray="169.65" stroke-dashoffset="169.65"></circle>
+            </svg>
+            <div class="ring-text" id="ringTodosText">0%</div>
+          </div>
+        </div>
+
+        <div class="card card-clickable kpi-card" onclick="switchTab('meds')">
+          <div>
+            <div class="kpi-label">💊 תרופות ותוספים לתיק היד</div>
+            <div class="kpi-value" id="kpiMedsVal">0 / 5</div>
+            <div class="kpi-meta" id="kpiMedsMeta">לחץ למעבר לתרופות ←</div>
+          </div>
+          <div class="ring-wrap">
+            <svg viewBox="0 0 66 66">
+              <circle class="ring-bg" cx="33" cy="33" r="27"></circle>
+              <circle class="ring-fill" id="ringMeds" cx="33" cy="33" r="27" stroke="#7c3aed" stroke-dasharray="169.65" stroke-dashoffset="169.65"></circle>
+            </svg>
+            <div class="ring-text" id="ringMedsText">0%</div>
+          </div>
+        </div>
+
+        <div class="card card-clickable kpi-card" onclick="switchTab('packing')">
+          <div>
+            <div class="kpi-label">🧳 רשימת אריזה מלאה</div>
+            <div class="kpi-value" id="kpiPackingVal">0 / 0</div>
+            <div class="kpi-meta" id="kpiPackingMeta">לחץ למעבר לאריזה ←</div>
+          </div>
+          <div class="ring-wrap">
+            <svg viewBox="0 0 66 66">
+              <circle class="ring-bg" cx="33" cy="33" r="27"></circle>
+              <circle class="ring-fill" id="ringPacking" cx="33" cy="33" r="27" stroke="#059669" stroke-dasharray="169.65" stroke-dashoffset="169.65"></circle>
+            </svg>
+            <div class="ring-text" id="ringPackingText">0%</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flights Grid -->
+      <div class="grid-2">
+        <!-- Outbound Flight -->
+        <div class="flight-card">
+          <div class="flight-header">
+            <div class="flight-dir">🛫 טיסת הלוך — שישי, 27.11.2026</div>
+            <span class="tag tag-blue">1 מזוודה (1PC)</span>
+          </div>
+          <div class="flight-body">
+            <div class="leg-row">
+              <div>
+                <div class="airport-code">TLV</div>
+                <div class="airport-time">10:45</div>
+                <div class="airport-meta">תל אביב • טרמינל 3</div>
+              </div>
+              <div class="leg-center">
+                <div class="leg-flight-no">LY383 (אל על)</div>
+                <div class="leg-line"></div>
+                <div class="leg-dur">03:45 שעות • מושב 38C</div>
+              </div>
+              <div style="text-align: left;">
+                <div class="airport-code">FCO</div>
+                <div class="airport-time">13:30</div>
+                <div class="airport-meta">רומא • טרמינל 3</div>
+              </div>
+            </div>
+
+            <div class="layover-banner">
+              <span>⏱️ קונקשן ברומא: <strong>4 שעות ו-45 דקות</strong></span>
+              <span>🛂 שימו לב לרישום ביומטרי EES</span>
+            </div>
+
+            <div class="leg-row">
+              <div>
+                <div class="airport-code">FCO</div>
+                <div class="airport-time">18:15</div>
+                <div class="airport-meta">רומא • טרמינל 3</div>
+              </div>
+              <div class="leg-center">
+                <div class="leg-flight-no">LY8843 (Aerolíneas)</div>
+                <div class="leg-line"></div>
+                <div class="leg-dur">14:25 שעות • לבחור מושב!</div>
+              </div>
+              <div style="text-align: left;">
+                <div class="airport-code">EZE</div>
+                <div class="airport-time">04:40 <span style="font-size:0.75rem;color:var(--sun);">+1</span></div>
+                <div class="airport-meta">בואנוס איירס (שבת 28.11)</div>
+              </div>
+            </div>
+
+            <div class="codes-strip">
+              <button class="copy-chip" onclick="copyText('ZCBPYU', 'קוד אל על')">📋 אל על: <code>ZCBPYU</code></button>
+              <button class="copy-chip" onclick="copyText('QVCOOJ', 'קוד Aerolíneas')">📋 AR (לבחירת מושב): <code>QVCOOJ</code></button>
+              <button class="copy-chip" onclick="copyText('1142495661387', 'מספר כרטיס')">🎫 כרטיס: <code>1142495661387</code></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Return Flight + Accommodation -->
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <div class="flight-card">
+            <div class="flight-header">
+              <div class="flight-dir">🛬 טיסת חזור ישירה — שני, 07.12.2026</div>
+              <span class="tag tag-green">טיסה ישירה</span>
+            </div>
+            <div class="flight-body">
+              <div class="leg-row">
+                <div>
+                  <div class="airport-code">EZE</div>
+                  <div class="airport-time">10:45</div>
+                  <div class="airport-meta">בואנוס איירס • טרמינל P</div>
+                </div>
+                <div class="leg-center">
+                  <div class="leg-flight-no">LY42 (אל על)</div>
+                  <div class="leg-line"></div>
+                  <div class="leg-dur">15:15 שעות • מושב 37K</div>
+                </div>
+                <div style="text-align: left;">
+                  <div class="airport-code">TLV</div>
+                  <div class="airport-time">07:00 <span style="font-size:0.75rem;color:var(--sun);">+1</span></div>
+                  <div class="airport-meta">תל אביב (שלישי 08.12)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="flex: 1;">
+            <div class="section-heading" style="margin-bottom: 10px;">
+              <h2>🏠 לינה ודגשי תשלום בבואנוס איירס</h2>
+            </div>
+            <div class="info-list">
+              <div class="info-row">
+                <span>📍</span>
+                <div>
+                  <strong>דירה במרכז העיר:</strong> רח' Suipacha פינת Viamonte (אירוח אצל Norberto Gossis — 4 אורחים: זוגי + 2 יחיד).
+                  <button class="mini-link-btn" style="margin-right:6px;" onclick="copyText('Suipacha y Viamonte, Buenos Aires', 'כתובת הדירה')">העתק כתובת</button>
+                </div>
+              </div>
+              <div class="info-row">
+                <span>💳</span>
+                <div><strong>תשלום באשראי (MEP):</strong> לשלם כמעט הכל ב-Visa/Mastercard — ובמסופון לבחור תמיד חיוב ב<strong>פזו ארגנטינאי (ARS)</strong> ולא בדולר.</div>
+              </div>
+              <div class="info-row">
+                <span>💵</span>
+                <div><strong>מזומן לגיבוי:</strong> 200–300$ בשטרות של <strong>100$ חדשים עם הפס הכחול</strong> (ישרים, ללא קרעים או חותמות).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Jet Lag Stepper -->
+      <div class="card">
+        <div class="section-heading">
+          <h2>🌙 תוכנית פעולה נגד ג'ט לג (לחץ על כל שלב)</h2>
+          <span class="tag tag-violet">המפתח: לדחות שינה לחצי השני של הטיסה מרומא</span>
+        </div>
+        <div class="jetlag-steps" id="jetlagSteps"></div>
+        <div class="jl-detail-box" id="jetlagDetail"></div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 2: TO-DO LIST ================= -->
+    <section id="tab-todos" class="tab-panel" role="tabpanel">
+      <div class="section-heading">
+        <div>
+          <h2>📋 רשימת משימות לפני הטיסה (To-Do List)</h2>
+          <div class="section-sub">כל המשימות שרוכזו מהמיילים, היומן והמחברת שלך — לחץ על "פרטים" בכל משימה להרחבה</div>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-track"><div class="progress-fill" id="barTodos" style="width:0%"></div></div>
+          <div class="progress-label" id="labelTodos">0%</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-pills" id="todoFilters">
+          <button class="pill-btn active" data-filter="all">הכל</button>
+          <button class="pill-btn" data-filter="urgent">דחוף / חסר</button>
+          <button class="pill-btn" data-filter="partial">סגור חלקית</button>
+          <button class="pill-btn" data-filter="check">לבדיקה</button>
+          <button class="pill-btn" data-filter="done">הושלמו ✓</button>
+        </div>
+      </div>
+
+      <div class="items-grid" id="todoList"></div>
+
+      <form class="add-bar" id="addTodoForm">
+        <input type="text" class="add-input" id="newTodoTitle" placeholder="הוסף משימה חדשה לרשימה..." required />
+        <select class="add-select" id="newTodoStatus">
+          <option value="urgent">דחוף / חסר</option>
+          <option value="check" selected>לבדיקה</option>
+          <option value="partial">סגור חלקית</option>
+        </select>
+        <button type="submit" class="btn-primary">+ הוסף משימה</button>
+      </form>
+    </section>
+
+    <!-- ================= TAB 3: MEDICATIONS & SUPPLEMENTS ================= -->
+    <section id="tab-meds" class="tab-panel" role="tabpanel">
+      <div class="section-heading">
+        <div>
+          <h2>💊 תרופות ותוספים — מינימום הכרחי לתיק היד</h2>
+          <div class="section-sub">רשימה מקוצרת וממוקדת לטיסה ולמקרי חירום (בלי לסחוב בית מרקחת שלם מהארץ)</div>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-track"><div class="progress-fill" id="barMeds" style="width:0%"></div></div>
+          <div class="progress-label" id="labelMeds">0%</div>
+        </div>
+      </div>
+
+      <div class="callout callout-amber">
+        <div class="callout-icon">⚠️</div>
+        <div>
+          <strong>דגש חשוב בקניית המגנזיום:</strong> לבקש מהרוקח <strong>מגנזיום גליצינאט / ביסגליצינאט</strong> (עדיף ביותר לשינה) או <strong>מגנזיום ציטראט</strong>.
+          <strong>להימנע ממגנזיום אוקסיד</strong> — ספיגתו נמוכה והוא עלול לגרום לאי-נוחות בבטן או ליציאות רכות בטיסה הארוכה.
+        </div>
+      </div>
+
+      <div class="items-grid" id="medsList"></div>
+
+      <form class="add-bar" id="addMedForm">
+        <input type="text" class="add-input" id="newMedTitle" placeholder="הוסף תרופה או תוסף נוסף..." required />
+        <input type="text" class="add-input" id="newMedNote" placeholder="הערה / תזמון (אופציונלי)" style="max-width: 260px;" />
+        <button type="submit" class="btn-primary">+ הוסף פריט</button>
+      </form>
+
+      <div class="grid-2" style="margin-top: 18px; margin-bottom: 0;">
+        <div class="callout callout-blue" style="margin-bottom: 0;">
+          <div class="callout-icon">🏥</div>
+          <div>
+            <strong>טיפ בתי מרקחת בבואנוס איירס (Farmacity):</strong>
+            רשת <em>Farmacity</em> פזורה בכל פינה בעיר. אם תרגיש קושי להירדם בלילות הראשונים, <strong>מלטונין (1–3 מ"ג)</strong> נמכר שם (וגם בחלק מבתי המרקחת בשדה ברומא במינון 1 מ"ג) <strong>ללא מרשם רופא</strong>.
+          </div>
+        </div>
+        <div class="callout callout-green" style="margin-bottom: 0;">
+          <div class="callout-icon">🎒</div>
+          <div>
+            <strong>למה תרופות מרשם בתיק היד ולא במזוודה?</strong>
+            1) חשש לעיכוב מזוודה בקונקשן ברומא (מעבר מאל על ל-AR). 2) נגישות לאורך 22+ שעות דרך. 3) הגנה מטמפרטורות קיצון בבטן המטוס.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 4: PACKING LIST ================= -->
+    <section id="tab-packing" class="tab-panel" role="tabpanel">
+      <div class="section-heading">
+        <div>
+          <h2>🧳 רשימת אריזה — בואנוס איירס (10 לילות)</h2>
+          <div class="section-sub">סנן לפי קטגוריה כדי להתמקד בכל תיק בנפרד בלי רשימה אחת ארוכה</div>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-track"><div class="progress-fill" id="barPacking" style="width:0%"></div></div>
+          <div class="progress-label" id="labelPacking">0%</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-pills" id="packingFilters">
+          <button class="pill-btn active" data-cat="carryon">🎒 תיק עלייה למטוס</button>
+          <button class="pill-btn" data-cat="clothes">👕 ביגוד והנעלה</button>
+          <button class="pill-btn" data-cat="tech">🔌 אלקטרוניקה ומתאמים</button>
+          <button class="pill-btn" data-cat="toiletries">🧴 רחצה וטיפוח</button>
+          <button class="pill-btn" data-cat="all">📋 הצג הכל</button>
+          <button class="pill-btn" data-cat="remaining">⏳ מה נשאר לארוז</button>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="packingSearch" placeholder="חיפוש פריט..." />
+        </div>
+      </div>
+
+      <div class="items-grid" id="packingList"></div>
+
+      <form class="add-bar" id="addPackingForm">
+        <input type="text" class="add-input" id="newPackingTitle" placeholder="הוסף פריט חדש לרשימת האריזה..." required />
+        <select class="add-select" id="newPackingCat">
+          <option value="carryon">🎒 תיק עלייה למטוס</option>
+          <option value="clothes">👕 ביגוד והנעלה</option>
+          <option value="tech">🔌 אלקטרוניקה ומתאמים</option>
+          <option value="toiletries">🧴 רחצה וטיפוח</option>
+        </select>
+        <button type="submit" class="btn-primary">+ הוסף פריט</button>
+      </form>
+    </section>
+
+    <div class="footer-note">
+      כל הסימונים והפריטים שהוספת נשמרים אוטומטית בדפדפן (LocalStorage) ועובדים גם אופליין במהלך הטיסה • קיצורי מקלדת במחשב: 1–4 למעבר בין טאבים
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ================= DEFAULT DATA =================
+    const STORAGE_KEY = 'argentina_trip_v3_state';
+
+    const DEFAULT_TODOS = [
+      {
+        id: 't1',
+        title: 'טיסות, בחירת מושב וצ׳ק-אין',
+        status: 'partial',
+        statusLabel: 'סגור חלקית',
+        summary: 'קוד אל על: ZCBPYU | קוד AR: QVCOOJ (הלוך 38C, חזור 37K)',
+        details: [
+          'לבחור מושב למקטע רומא–בואנוס איירס באתר Aerolíneas Argentinas (קוד QVCOOJ).',
+          'לבצע צ׳ק-אין אונליין 24 שעות לפני ההמראה (חמישי, 26.11).',
+          'להיערך לרישום הביומטרי החדש של האיחוד האירופי (EES) בקונקשן ברומא.'
+        ],
+        done: false
+      },
+      {
+        id: 't2',
+        title: 'לינה בבואנוס איירס (Norberto Gossis)',
+        status: 'partial',
+        statusLabel: 'סגור חלקית',
+        summary: 'דירה במרכז העיר – רח׳ Suipacha פינת Viamonte (4 אורחים)',
+        details: [
+          'לוודא מול נורברטו שהתקלה במים החמים (agua caliente) שציין ביולי טופלה.',
+          'לתאם איתו הגעה מוקדמת וקבלת מפתחות — הנחיתה בשבת 28.11 ב-04:40 לפנות בוקר.'
+        ],
+        done: false
+      },
+      {
+        id: 't3',
+        title: 'תיקון שעת הנחיתה ביומן המשפחה',
+        status: 'urgent',
+        statusLabel: 'דורש תיקון',
+        summary: 'ביומן "הנודלמנס" החזרה ב-8.12 רשומה בשגיאה ב-22:30–23:30',
+        details: [
+          'לעדכן את אירוע החזרה ב-08.12 לשעה 07:00 בבוקר (מועד הנחיתה בפועל של LY42 בנתב״ג).'
+        ],
+        done: false
+      },
+      {
+        id: 't4',
+        title: 'ביטוח נסיעות לחו״ל',
+        status: 'urgent',
+        statusLabel: 'חסר / דחוף',
+        summary: 'לא אותר אישור פוליסה בתוקף ל-2026 (רק פוליסה ישנה מ-2025)',
+        details: [
+          'לוודא אם הופעל ביטוח דרך כרטיס האשראי או דרך לילך.',
+          'אם אין — להפעיל פוליסה (כולל כבודה ואקסטרים אם רלוונטי) ולשמור PDF באופליין בטלפון.'
+        ],
+        done: false
+      },
+      {
+        id: 't5',
+        title: 'רכישה והתקנת eSIM מראש',
+        status: 'urgent',
+        statusLabel: 'חסר / דחוף',
+        summary: 'להתקין בבית על Wi-Fi לפני היציאה (חמישי בערב / שישי בבוקר)',
+        details: [
+          'צריך אינטרנט מיד בנחיתה בשבת 04:40 עבור מונית ותקשורת עם נורברטו.',
+          'לבדוק חבילה שכוללת גם את הקונקשן באיטליה (למשל Voye או Airalo) — ולהפעיל נדידת נתונים רק בנחיתה.'
+        ],
+        done: false
+      },
+      {
+        id: 't6',
+        title: 'מילואים ואילוצי עבודה',
+        status: 'check',
+        statusLabel: 'לבדיקה',
+        summary: 'עדכון צו מילואים (18.11) + טבלת אילוצים מסומנת מ-29.11',
+        details: [
+          'לוודא שאין חפיפה בין עדכון צו המילואים לבין תאריכי הטיסה (27.11–08.12).',
+          'לבדוק אם צריך לעדכן אילוץ ב-Drive גם עבור הימים 27–28.11.'
+        ],
+        done: false
+      },
+      {
+        id: 't7',
+        title: 'היערכות משפחתית בארץ (אירועי הילדים)',
+        status: 'check',
+        statusLabel: 'לבדיקה',
+        summary: 'סנכרון מלא עם מי שנשאר עם הילדים ב-27.11–08.12',
+        details: [
+          '30.11 (08:30): יום הורים לדן.',
+          '03.12: מסיבות חנוכה לנבו ולאלה.',
+          '05.12 (09:30): מנה שנייה של ורמוקס לאלה.',
+          '06.12: חופש לדן ולנבו.'
+        ],
+        done: false
+      },
+      {
+        id: 't8',
+        title: 'דרכון, דולרים, אפליקציות ורישיון',
+        status: 'check',
+        statusLabel: 'לבדיקה',
+        summary: 'בנק הדואר / צ׳יינג׳, אפליקציות תחבורה ותוקף מסמכים',
+        details: [
+          'לוודא דרכון בתוקף ל-6 חודשים קדימה + לפחות 2 עמודים ריקים.',
+          'לקנות 200–300$ במזומן בשטרות 100$ חדשים (פס כחול, ללא קרעים) בבנק הדואר או בצ׳יינג׳ מורשה.',
+          'להוריד Uber, Cabify, מפות אופליין ב-Google Maps וחבילת ספרדית ב-Google Translate.',
+          'רישיון נהיגה בינלאומי (11 ₪) — נדרש רק אם מתכננים לשכור רכב מחוץ לעיר.'
+        ],
+        done: false
+      }
+    ];
+
+    const DEFAULT_MEDS = [
+      {
+        id: 'm1',
+        title: 'מגנזיום גליצינאט או ציטראט',
+        badge: 'ללא מרשם • תיק יד',
+        badgeType: 'violet',
+        note: 'לקחת כחצי שעה לפני חלון השינה בחצי השני של הטיסה מרומא (להרפיית שרירים). לא לקנות מגנזיום אוקסיד!',
+        done: false
+      },
+      {
+        id: 'm2',
+        title: 'אדוויל או אקמול (חפיסה אחת)',
+        badge: 'כאבים וחום • תיק יד',
+        badgeType: 'blue',
+        note: 'מספיקה חפיסה אחת זמינה בתיק העלייה למטוס לכאבי ראש או חום בדרך.',
+        done: false
+      },
+      {
+        id: 'm3',
+        title: 'תרסיס לאף (אוטריווין) + דקסמול קולד',
+        badge: 'אוזניים ומזגן • תיק יד',
+        badgeType: 'blue',
+        note: 'מעולה להקלה על לחץ באוזניים בהמראות/נחיתות ולהצטננות ממזגן המטוס.',
+        done: false
+      },
+      {
+        id: 'm4',
+        title: 'אימודיום (Imodium)',
+        badge: 'חירום בטן • תיק יד',
+        badgeType: 'amber',
+        note: 'נגד שלשולים — הפריט היחיד שבאמת מבאס לצאת לחפש ברחוב כשצריכים אותו דחוף.',
+        done: false
+      },
+      {
+        id: 'm5',
+        title: 'תרופות מרשם קבועות (אם יש)',
+        badge: 'חובה בתיק היד!',
+        badgeType: 'rose',
+        note: 'באריזה המקורית בלבד. לא לשלוח במזוודה (הגנה מעיכוב בקונקשן וטמפרטורה נמוכה בבטן המטוס).',
+        done: false
+      }
+    ];
+
+    const DEFAULT_PACKING = [
+      // Carry-on
+      { id: 'p1', cat: 'carryon', title: 'דרכון בתוקף (+ צילום בטלפון)', note: 'לוודא תוקף 6+ חודשים', done: false },
+      { id: 'p2', cat: 'carryon', title: '2 כרטיסי אשראי (Visa/Mastercard)', note: 'לוודא שזוכרים קוד סודי (PIN)', done: false },
+      { id: 'p3', cat: 'carryon', title: '200–300$ מזומן (שטרות 100$ חדשים)', note: 'פס כחול, ללא קרעים או חותמות', done: false },
+      { id: 'p4', cat: 'carryon', title: 'כיסוי עיניים + אטמי אוזניים', note: 'קריטי לחלון השינה מרומא לבואנוס איירס', done: false },
+      { id: 'p5', cat: 'carryon', title: 'כרית צוואר נוחה לטיסה', note: 'לטיסת הלילה של 14:25 שעות', done: false },
+      { id: 'p6', cat: 'carryon', title: 'אוזניות (עדיף מסננות רעשים)', note: 'כולל מתאם/כבל טעינה', done: false },
+      { id: 'p7', cat: 'carryon', title: 'סוללת גיבוי (Power Bank)', note: 'חובה בתיק העלייה למטוס (אסור במזוודה)', done: false },
+      { id: 'p8', cat: 'carryon', title: 'בקבוק מים רב-פעמי ריק + עט', note: 'למילוי אחרי הבידוק למניעת התייבשות', done: false },
+      { id: 'p9', cat: 'carryon', title: 'סט בגדים להחלפה (חולצה + לבנים)', note: 'למקרה עיכוב מזוודה בקונקשן ברומא', done: false },
+      { id: 'p10', cat: 'carryon', title: 'שכבה דקה למזגן במטוס', note: 'סווטשירט או ז׳קט קל', done: false },
+
+      // Clothes
+      { id: 'p11', cat: 'clothes', title: '8–10 חולצות קצרות / טי-שירטים', note: 'ביום חם ונעים: 25°–30°', done: false },
+      { id: 'p12', cat: 'clothes', title: '2–3 חולצות יפות ליציאה בערב', note: 'למסעדות ולבילוי בעיר', done: false },
+      { id: 'p13', cat: 'clothes', title: '3–4 מכנסיים קצרים + 2 ארוכים / ג׳ינס', note: 'ארוכים לערב (17°–21°) ולטיסות', done: false },
+      { id: 'p14', cat: 'clothes', title: 'ז׳קט קל / מעיל רוח-גשם דק', note: 'לערב עם רוח או גשם קיצי קצר (ביגוד חורפי כבד מיותר)', done: false },
+      { id: 'p15', cat: 'clothes', title: 'לבנים וגרביים ל-11 ימים', note: 'כולל גרביים רכות לטיסה', done: false },
+      { id: 'p16', cat: 'clothes', title: '1–2 סטים של בגדי ספורט', note: 'לריצה/הליכה ב-Puerto Madero או Bosques de Palermo', done: false },
+      { id: 'p17', cat: 'clothes', title: 'נעלי הליכה נוחות במיוחד', note: 'בואנוס איירס היא עיר של המון הליכה', done: false },
+      { id: 'p18', cat: 'clothes', title: 'סנדלים / כפכפים + נעליים לערב', note: 'כפכפים נוחים גם לדירה', done: false },
+      { id: 'p19', cat: 'clothes', title: 'כובע ומשקפי שמש + פיג׳מה קלה', note: 'השמש באביב-קיץ חזקה', done: false },
+
+      // Tech
+      { id: 'p20', cat: 'tech', title: 'מתאם חשמל Type I או אוניברסלי', note: 'להביא מהארץ! נוחתים בשבת ב-04:40 כשחנויות סגורות', done: false },
+      { id: 'p21', cat: 'tech', title: 'מטען קיר מהיר + מפצל USB', note: 'לטעינת טלפון, שעון ואוזניות יחד', done: false },
+      { id: 'p22', cat: 'tech', title: 'כבלי טעינה (טלפון / אוזניות / שעון)', note: 'אחד מהם בתיק היד לטיסה', done: false },
+      { id: 'p23', cat: 'tech', title: 'התקנת eSIM + אפליקציות חובה', note: 'Uber, Cabify, Google Maps אופליין, ספרדית ב-Translate', done: false },
+      { id: 'p24', cat: 'tech', title: 'מסמכים באופליין בטלפון (PDF)', note: 'כרטיסי טיסה, ביטוח נסיעות, כתובת הדירה', done: false },
+
+      // Toiletries
+      { id: 'p25', cat: 'toiletries', title: 'מברשת ומשחת שיניים', note: 'בתיק היד לרענון בקונקשן ברומא או לפני הנחיתה', done: false },
+      { id: 'p26', cat: 'toiletries', title: 'דאודורנט, בושם וכלי גילוח', note: 'שאר הדברים זמינים בכל Farmacity', done: false },
+      { id: 'p27', cat: 'toiletries', title: 'קרם הגנה מהשמש', note: 'לשיטוטים ביום ובפארקים', done: false },
+      { id: 'p28', cat: 'toiletries', title: 'דוחה יתושים קטן', note: 'שימושי בפארקים ובאזור הטיילת', done: false },
+      { id: 'p29', cat: 'toiletries', title: 'שפתון לחות + טיפות עיניים', note: 'נגד היובש בטיסות הארוכות', done: false },
+      { id: 'p30', cat: 'toiletries', title: 'שקית בד לכביסה מלוכלכת', note: 'שומר על סדר במזוודה', done: false }
+    ];
+
+    const JETLAG_STAGES = [
+      {
+        step: 'שלב 1',
+        title: 'ת״א ← רומא + קונקשן',
+        time: '10:45–18:15 (שעון איטליה)',
+        icon: '☕',
+        badge: 'להישאר ערים לגמרי',
+        tips: [
+          'בלי שנ״צ בטיסה לרומא או בהמתנה בשדה (4:45 שעות).',
+          'לנצל את הקונקשן להליכה, מתיחות וארוחה מסודרת.',
+          'זה הזמן לקפה האחרון של היום — אחרי ההמראה מרומא לוותר על קפאין.'
+        ]
+      },
+      {
+        step: 'שלב 2',
+        title: 'חצי ראשון של הטיסה מרומא',
+        time: '14:15–20:00 (שעון ארגנטינה)',
+        icon: '🎬',
+        badge: 'לא להירדם מוקדם מדי!',
+        tips: [
+          'כשממריאים ב-18:15 מרומא, בבואנוס איירס רק 14:15 בצהריים.',
+          'להעביר כבר עכשיו את השעון בטלפון לשעון ארגנטינה.',
+          'לאכול את ארוחת הערב במטוס ולראות סרט; להימנע מאלכוהול (שובר שינה עמוקה).'
+        ]
+      },
+      {
+        step: 'שלב 3',
+        title: 'חלון השינה הקריטי',
+        time: '20:00–04:40 (שעון ארגנטינה)',
+        icon: '😴',
+        badge: 'מגנזיום + 6–7 שעות שינה',
+        tips: [
+          'לקחת מגנזיום (גליצינאט או ציטראט) כחצי שעה לפני ההירדמות.',
+          'לשים כיסוי עיניים ואטמי אוזניים ולכוון ל-6–7 שעות שינה רצופות עד ההנמכה.',
+          'כך תנחתו ב-04:40 רעננים יחסית — כאילו פשוט קמתם מוקדם בבוקר.'
+        ]
+      },
+      {
+        step: 'שלב 4',
+        title: 'היום הראשון בבואנוס איירס',
+        time: 'שבת 28.11 • 04:40–22:00',
+        icon: '☀️',
+        badge: 'אור שמש + בלי שנ״צ ארוך',
+        tips: [
+          'מיד אחרי ששמים מזוודות בדירה ומתארגנים — לצאת להליכה באור שמש טבעי (מאפס את השעון הביולוגי).',
+          'אם יש התרסקות בצהריים: מותר תנומה של 20–30 דקות בלבד (ורק לפני 14:00).',
+          'למשוך ערות עד 21:00–22:00 בערב וללכת לישון לפי השעון המקומי.'
+        ]
+      }
+    ];
+
+    const CAT_LABELS = {
+      carryon: { name: 'תיק עלייה למטוס', icon: '🎒', tag: 'tag-blue' },
+      clothes: { name: 'ביגוד והנעלה', icon: '👕', tag: 'tag-green' },
+      tech: { name: 'אלקטרוניקה ומתאמים', icon: '🔌', tag: 'tag-violet' },
+      toiletries: { name: 'רחצה וטיפוח', icon: '🧴', tag: 'tag-amber' }
+    };
+
+    // ================= STATE MANAGEMENT =================
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            todos: parsed.todos || JSON.parse(JSON.stringify(DEFAULT_TODOS)),
+            meds: parsed.meds || JSON.parse(JSON.stringify(DEFAULT_MEDS)),
+            packing: parsed.packing || JSON.parse(JSON.stringify(DEFAULT_PACKING)),
+            activeTab: parsed.activeTab || 'overview',
+            todoFilter: parsed.todoFilter || 'all',
+            packingCat: parsed.packingCat || 'carryon',
+            jetlagStep: typeof parsed.jetlagStep === 'number' ? parsed.jetlagStep : 2,
+            theme: parsed.theme || 'light'
+          };
+        }
+      } catch (e) {}
+      return {
+        todos: JSON.parse(JSON.stringify(DEFAULT_TODOS)),
+        meds: JSON.parse(JSON.stringify(DEFAULT_MEDS)),
+        packing: JSON.parse(JSON.stringify(DEFAULT_PACKING)),
+        activeTab: 'overview',
+        todoFilter: 'all',
+        packingCat: 'carryon',
+        jetlagStep: 2,
+        theme: 'light'
+      };
+    }
+
+    let state = loadState();
+    let expandedTodos = {};
+    let packingSearchQuery = '';
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // ================= TOAST & COPY =================
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(`✓ ${label} הועתק: ${text}`);
+        }).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(`✓ ${label} הועתק: ${text}`); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    // ================= TABS =================
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      saveState();
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === 'tab-' + tabId);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Keyboard shortcuts 1-4
+    document.addEventListener('keydown', (e) => {
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+      const map = { '1': 'overview', '2': 'todos', '3': 'meds', '4': 'packing' };
+      if (map[e.key]) switchTab(map[e.key]);
+    });
+
+    // ================= THEME =================
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      const btn = document.getElementById('themeToggleBtn');
+      btn.textContent = state.theme === 'dark' ? '☀️ מצב בהיר' : '🌙 מצב כהה';
+    }
+
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      saveState();
+    });
+
+    // ================= COUNTDOWN =================
+    function updateCountdown() {
+      const target = new Date('2026-11-27T10:45:00+02:00').getTime();
+      const now = Date.now();
+      const diff = target - now;
+      const chip = document.getElementById('countdownChip');
+      if (diff <= 0) {
+        chip.textContent = '✈️ טיסה נעימה לארגנטינה!';
+        return;
+      }
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      if (days > 0) {
+        chip.textContent = `⏳ עוד ${days} ימים ו-${hours} שעות להמראה`;
+      } else {
+        chip.textContent = `⏳ עוד ${hours} שעות ו-${mins} דק׳ להמראה!`;
+      }
+    }
+
+    // ================= JET LAG RENDER =================
+    function renderJetLag() {
+      const stepsEl = document.getElementById('jetlagSteps');
+      const detailEl = document.getElementById('jetlagDetail');
+      stepsEl.innerHTML = JETLAG_STAGES.map((s, idx) => `
+        <button class="jl-step-btn ${state.jetlagStep === idx ? 'active' : ''}" onclick="selectJetLag(${idx})">
+          <div class="jl-step-num">${s.icon} ${s.step}</div>
+          <div class="jl-step-title">${s.title}</div>
+          <div class="jl-step-time">${s.time}</div>
+        </button>
+      `).join('');
+
+      const cur = JETLAG_STAGES[state.jetlagStep];
+      detailEl.innerHTML = `
+        <div style="flex:1; min-width: 240px;">
+          <div class="jl-detail-title">
+            <span>${cur.icon}</span>
+            <span>${cur.title}</span>
+            <span class="tag tag-blue">${cur.badge}</span>
+          </div>
+          <ul class="jl-detail-list">
+            ${cur.tips.map(t => `<li>${t}</li>`).join('')}
+          </ul>
+        </div>
+        <div style="text-align:left; font-size:0.82rem; color:var(--text-muted); font-weight:600;">
+          🕒 ${cur.time}
+        </div>
+      `;
+    }
+
+    window.selectJetLag = function(idx) {
+      state.jetlagStep = idx;
+      saveState();
+      renderJetLag();
+    };
+
+    // ================= PROGRESS & KPI UPDATE =================
+    function setRing(ringId, textId, pct) {
+      const C = 169.65;
+      const offset = C - (C * pct / 100);
+      document.getElementById(ringId).style.strokeDashoffset = offset;
+      document.getElementById(textId).textContent = pct + '%';
+    }
+
+    function updateProgress() {
+      const calc = (arr) => {
+        const total = arr.length;
+        const done = arr.filter(i => i.done).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+        return { total, done, pct };
+      };
+
+      const t = calc(state.todos);
+      const m = calc(state.meds);
+      const p = calc(state.packing);
+
+      // Badges in tabs
+      const setBadge = (id, stats) => {
+        const el = document.getElementById(id);
+        el.textContent = `${stats.done}/${stats.total}`;
+        el.classList.toggle('done', stats.total > 0 && stats.done === stats.total);
+      };
+      setBadge('badgeTodos', t);
+      setBadge('badgeMeds', m);
+      setBadge('badgePacking', p);
+
+      // Overview KPIs
+      document.getElementById('kpiTodosVal').textContent = `${t.done} / ${t.total}`;
+      document.getElementById('kpiMedsVal').textContent = `${m.done} / ${m.total}`;
+      document.getElementById('kpiPackingVal').textContent = `${p.done} / ${p.total}`;
+
+      setRing('ringTodos', 'ringTodosText', t.pct);
+      setRing('ringMeds', 'ringMedsText', m.pct);
+      setRing('ringPacking', 'ringPackingText', p.pct);
+
+      // Section bars
+      document.getElementById('barTodos').style.width = t.pct + '%';
+      document.getElementById('labelTodos').textContent = `${t.done}/${t.total} (${t.pct}%)`;
+      document.getElementById('barMeds').style.width = m.pct + '%';
+      document.getElementById('labelMeds').textContent = `${m.done}/${m.total} (${m.pct}%)`;
+      document.getElementById('barPacking').style.width = p.pct + '%';
+      document.getElementById('labelPacking').textContent = `${p.done}/${p.total} (${p.pct}%)`;
+    }
+
+    // ================= RENDER TODOS =================
+    function statusTagClass(status, done) {
+      if (done) return 'tag-green';
+      if (status === 'urgent') return 'tag-rose';
+      if (status === 'partial') return 'tag-amber';
+      return 'tag-blue';
+    }
+
+    function renderTodos() {
+      const list = document.getElementById('todoList');
+      const filtered = state.todos.filter(item => {
+        if (state.todoFilter === 'all') return true;
+        if (state.todoFilter === 'done') return item.done;
+        return !item.done && item.status === state.todoFilter;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="card" style="grid-column:1/-1; text-align:center; color:var(--text-muted); padding:28px;">אין משימות בסינון הזה 🎉</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => {
+        const isOpen = !!expandedTodos[item.id];
+        const hasDetails = item.details && item.details.length > 0;
+        return `
+          <div class="check-card ${item.done ? 'checked' : ''}">
+            <div class="check-top">
+              <button class="custom-cb ${item.done ? 'checked' : ''}" onclick="toggleTodo('${item.id}')" aria-label="סמן משימה">
+                ${item.done ? '✓' : ''}
+              </button>
+              <div class="item-main">
+                <div class="item-title-row">
+                  <span class="item-title" onclick="toggleTodo('${item.id}')">${escapeHtml(item.title)}</span>
+                  <span class="tag ${statusTagClass(item.status, item.done)}">${item.done ? 'הושלם ✓' : escapeHtml(item.statusLabel)}</span>
+                </div>
+                ${item.summary ? `<div class="item-desc">${escapeHtml(item.summary)}</div>` : ''}
+                <div class="item-actions">
+                  ${hasDetails ? `<button class="mini-link-btn" onclick="toggleTodoDetails('${item.id}')">${isOpen ? '▲ הסתר פרטים' : '▼ הצג פרטים ופעולות'}</button>` : ''}
+                  ${item.custom ? `<button class="delete-btn" onclick="deleteTodo('${item.id}')">מחק</button>` : ''}
+                </div>
+                ${hasDetails ? `
+                  <div class="item-details ${isOpen ? 'open' : ''}">
+                    <ul>${item.details.map(d => `<li>${escapeHtml(d)}</li>`).join('')}</ul>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.toggleTodo = function(id) {
+      const item = state.todos.find(x => x.id === id);
+      if (item) {
+        item.done = !item.done;
+        saveState();
+        renderTodos();
+        updateProgress();
+      }
+    };
+
+    window.toggleTodoDetails = function(id) {
+      expandedTodos[id] = !expandedTodos[id];
+      renderTodos();
+    };
+
+    window.deleteTodo = function(id) {
+      state.todos = state.todos.filter(x => x.id !== id);
+      saveState();
+      renderTodos();
+      updateProgress();
+      showToast('המשימה הוסרה');
+    };
+
+    document.querySelectorAll('#todoFilters .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.todoFilter = btn.dataset.filter;
+        saveState();
+        document.querySelectorAll('#todoFilters .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderTodos();
+      });
+    });
+
+    document.getElementById('addTodoForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('newTodoTitle').value.trim();
+      const status = document.getElementById('newTodoStatus').value;
+      if (!title) return;
+      const labels = { urgent: 'דחוף / חסר', check: 'לבדיקה', partial: 'סגור חלקית' };
+      state.todos.push({
+        id: 'tc_' + Date.now(),
+        title,
+        status,
+        statusLabel: labels[status],
+        summary: '',
+        details: [],
+        done: false,
+        custom: true
+      });
+      document.getElementById('newTodoTitle').value = '';
+      saveState();
+      renderTodos();
+      updateProgress();
+      showToast('✓ משימה חדשה נוספה');
+    });
+
+    // ================= RENDER MEDS =================
+    function renderMeds() {
+      const list = document.getElementById('medsList');
+      list.innerHTML = state.meds.map(item => `
+        <div class="check-card ${item.done ? 'checked' : ''}">
+          <div class="check-top">
+            <button class="custom-cb ${item.done ? 'checked' : ''}" onclick="toggleMed('${item.id}')" aria-label="סמן תרופה">
+              ${item.done ? '✓' : ''}
+            </button>
+            <div class="item-main">
+              <div class="item-title-row">
+                <span class="item-title" onclick="toggleMed('${item.id}')">${escapeHtml(item.title)}</span>
+                <span class="tag tag-${item.done ? 'green' : (item.badgeType || 'blue')}">${item.done ? 'מוכן ✓' : escapeHtml(item.badge || 'תיק יד')}</span>
+              </div>
+              ${item.note ? `<div class="item-desc">${escapeHtml(item.note)}</div>` : ''}
+              ${item.custom ? `<div class="item-actions"><button class="delete-btn" onclick="deleteMed('${item.id}')">מחק</button></div>` : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    window.toggleMed = function(id) {
+      const item = state.meds.find(x => x.id === id);
+      if (item) {
+        item.done = !item.done;
+        saveState();
+        renderMeds();
+        updateProgress();
+      }
+    };
+
+    window.deleteMed = function(id) {
+      state.meds = state.meds.filter(x => x.id !== id);
+      saveState();
+      renderMeds();
+      updateProgress();
+      showToast('הפריט הוסר');
+    };
+
+    document.getElementById('addMedForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('newMedTitle').value.trim();
+      const note = document.getElementById('newMedNote').value.trim();
+      if (!title) return;
+      state.meds.push({
+        id: 'mc_' + Date.now(),
+        title,
+        badge: 'תיק יד',
+        badgeType: 'blue',
+        note,
+        done: false,
+        custom: true
+      });
+      document.getElementById('newMedTitle').value = '';
+      document.getElementById('newMedNote').value = '';
+      saveState();
+      renderMeds();
+      updateProgress();
+      showToast('✓ פריט נוסף לרשימת התרופות');
+    });
+
+    // ================= RENDER PACKING =================
+    function renderPacking() {
+      const list = document.getElementById('packingList');
+      const q = packingSearchQuery.trim().toLowerCase();
+
+      const filtered = state.packing.filter(item => {
+        if (q) {
+          const hay = (item.title + ' ' + (item.note || '')).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        if (state.packingCat === 'all') return true;
+        if (state.packingCat === 'remaining') return !item.done;
+        return item.cat === state.packingCat;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="card" style="grid-column:1/-1; text-align:center; color:var(--text-muted); padding:28px;">לא נמצאו פריטים בקטגוריה הזו ✨</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => {
+        const catInfo = CAT_LABELS[item.cat] || { name: 'כללי', icon: '🧳', tag: 'tag-blue' };
+        return `
+          <div class="check-card ${item.done ? 'checked' : ''}">
+            <div class="check-top">
+              <button class="custom-cb ${item.done ? 'checked' : ''}" onclick="togglePacking('${item.id}')" aria-label="סמן פריט אריזה">
+                ${item.done ? '✓' : ''}
+              </button>
+              <div class="item-main">
+                <div class="item-title-row">
+                  <span class="item-title" onclick="togglePacking('${item.id}')">${escapeHtml(item.title)}</span>
+                  <span class="tag ${item.done ? 'tag-green' : catInfo.tag}">${item.done ? 'ארוז ✓' : `${catInfo.icon} ${catInfo.name}`}</span>
+                </div>
+                ${item.note ? `<div class="item-desc">${escapeHtml(item.note)}</div>` : ''}
+                ${item.custom ? `<div class="item-actions"><button class="delete-btn" onclick="deletePacking('${item.id}')">מחק</button></div>` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.togglePacking = function(id) {
+      const item = state.packing.find(x => x.id === id);
+      if (item) {
+        item.done = !item.done;
+        saveState();
+        renderPacking();
+        updateProgress();
+      }
+    };
+
+    window.deletePacking = function(id) {
+      state.packing = state.packing.filter(x => x.id !== id);
+      saveState();
+      renderPacking();
+      updateProgress();
+      showToast('הפריט הוסר מרשימת האריזה');
+    };
+
+    document.querySelectorAll('#packingFilters .pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.packingCat = btn.dataset.cat;
+        saveState();
+        document.querySelectorAll('#packingFilters .pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+        if (['carryon', 'clothes', 'tech', 'toiletries'].includes(state.packingCat)) {
+          document.getElementById('newPackingCat').value = state.packingCat;
+        }
+        renderPacking();
+      });
+    });
+
+    document.getElementById('packingSearch').addEventListener('input', (e) => {
+      packingSearchQuery = e.target.value;
+      renderPacking();
+    });
+
+    document.getElementById('addPackingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('newPackingTitle').value.trim();
+      const cat = document.getElementById('newPackingCat').value;
+      if (!title) return;
+      state.packing.push({
+        id: 'pc_' + Date.now(),
+        cat,
+        title,
+        note: '',
+        done: false,
+        custom: true
+      });
+      document.getElementById('newPackingTitle').value = '';
+      state.packingCat = cat;
+      document.querySelectorAll('#packingFilters .pill-btn').forEach(b => b.classList.toggle('active', b.dataset.cat === cat));
+      saveState();
+      renderPacking();
+      updateProgress();
+      showToast('✓ פריט נוסף לרשימת האריזה');
+    });
+
+    // ================= RESET =================
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      if (!confirm('לאפס את כל הסימונים והפריטים שהוספת לברירת המחדל?')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      state = loadState();
+      expandedTodos = {};
+      initUI();
+      showToast('✓ כל הרשימות אופסו');
+    });
+
+    // ================= UTILS =================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ================= INIT =================
+    function initUI() {
+      applyTheme();
+      updateCountdown();
+      setInterval(updateCountdown, 60000);
+
+      // Sync filter pill UI
+      document.querySelectorAll('#todoFilters .pill-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === state.todoFilter));
+      document.querySelectorAll('#packingFilters .pill-btn').forEach(b => b.classList.toggle('active', b.dataset.cat === state.packingCat));
+      if (['carryon', 'clothes', 'tech', 'toiletries'].includes(state.packingCat)) {
+        document.getElementById('newPackingCat').value = state.packingCat;
+      }
+
+      renderJetLag();
+      renderTodos();
+      renderMeds();
+      renderPacking();
+      updateProgress();
+      switchTab(state.activeTab);
+    }
+
+    initUI();
+  </script>
+</body>
+</html>
